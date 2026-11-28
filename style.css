@@ -1,0 +1,54 @@
+window { background-color: #f4f6fb; }
+.root { padding: 18px; }
+
+.title { font-size: 24px; font-weight: bold; color: #1f2a44; }
+
+searchentry, entry {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #c8cfe0;
+    background: #ffffff;
+}
+searchentry:focus, entry:focus { border-color: #3b6cf6; }
+
+.list-header {
+    padding: 8px 12px;
+    background: #1f2a44;
+    color: #ffffff;
+    
+    border-radius: 8px 8px 0 0;
+}
+
+list { background: #ffffff; }
+row { padding: 8px 12px; border-bottom: 1px solid #e6e9f2; }
+row:hover { background: #eef2ff; }
+row:selected { background: #dbe5ff; color: #1f2a44; }
+
+/* Feature: low-stock rows turn red */
+row.low-stock { background: #ffe9e9; color: #a61b1b; }
+row.low-stock:selected { background: #ffc9c9; }
+
+button { padding: 8px 18px; border-radius: 8px; font-weight: bold; border: none; }
+.btn-add     { background: #22a06b; color: #fff; }
+.btn-update  { background: #3b6cf6; color: #fff; }
+.btn-delete  { background: #d64545; color: #fff; }
+.btn-neutral { background: #dfe3ee; color: #1f2a44; }
+button:hover { opacity: 0.88; }
+
+.status { color: #22734f; font-style: italic; }
+.status.error { color: #c0392b; }
+.total { font-weight: bold; color: #1f2a44; }
+
+/* Stock in / out, history and reports */
+.btn-in   { background: #1b9e8a; color: #fff; }
+.btn-out  { background: #e08a1e; color: #fff; }
+.btn-info { background: #6b4de6; color: #fff; }
+
+.move-in  { color: #22734f; font-weight: bold; }
+.move-out { color: #a61b1b; font-weight: bold; }
+
+.card { background: #ffffff; border-radius: 12px; padding: 16px; border: 1px solid #e0e5f0; }
+.stat-number { font-size: 26px; font-weight: bold; color: #1f2a44; }
+.stat-number.low { color: #c0392b; }
+.stat-caption { color: #6b7490; }
+.section { font-size: 16px; font-weight: bold; color: #1f2a44; }
