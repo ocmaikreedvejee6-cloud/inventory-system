@@ -52,3 +52,8 @@ button:hover { opacity: 0.88; }
 .stat-number.low { color: #c0392b; }
 .stat-caption { color: #6b7490; }
 .section { font-size: 16px; font-weight: bold; color: #1f2a44; }
+
+/* Point of sale, sales history and printable report */
+.btn-pos   { background: #0e7490; color: #fff; }
+.btn-print { background: #475569; color: #fff; }
+.pos-total { font-size: 20px; font-weight: bold; color: #1f2a44; }

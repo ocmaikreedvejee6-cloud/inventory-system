@@ -2,3 +2,7 @@
 dist/
 inventory.db
 inventory_export.csv
+receipt_*.html
+inventory_report.html
+monthly_report_*.html
+*.o
